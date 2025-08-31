@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-images"></i> Pixel Gallery</h1>
+            <p class="subtitle">Explore stunning images from various categories. Filter by tags, search for specific content, or sort images by date or category.</p>
+            
+            <div class="controls">
+                <div class="search-container">
+                    <input type="text" id="search-input" placeholder="Search images by title, description or tags...">
+                    <button id="search-btn"><i class="fas fa-search"></i> Search</button>
+                </div>
+                
+                <div class="sorting">
+                    <label for="sort-select"><i class="fas fa-sort"></i> Sort By:</label>
+                    <select id="sort-select">
+                        <option value="default">Default</option>
+                        <option value="date-new">Newest First</option>
+                        <option value="date-old">Oldest First</option>
+                        <option value="category">Category</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">
+                    <i class="fas fa-layer-group"></i> All Images
+                </button>
+                <button class="filter-btn" data-filter="nature">
+                    <i class="fas fa-tree"></i> Nature
+                </button>
+                <button class="filter-btn" data-filter="architecture">
+                    <i class="fas fa-building"></i> Architecture
+                </button>
+                <button class="filter-btn" data-filter="technology">
+                    <i class="fas fa-laptop-code"></i> Technology
+                </button>
+                <button class="filter-btn" data-filter="travel">
+                    <i class="fas fa-plane"></i> Travel
+                </button>
+                <button class="filter-btn" data-filter="abstract">
+                    <i class="fas fa-palette"></i> Abstract
+                </button>
+                <button class="filter-btn" data-filter="people">
+                    <i class="fas fa-user"></i> People
+                </button>
+            </div>
+        </header>
+        
+        <div class="gallery" id="image-gallery">
+            <!-- Images will be populated by JavaScript -->
+        </div>
+        
+        <div class="counter" id="image-counter">
+            Loading images...
+        </div>
+        
+        <footer>
+            <p>Advanced Image Gallery with Filtering | Created with HTML, CSS & JavaScript</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
